@@ -1,0 +1,5 @@
+{
+  "name": "Dr Pepper - There's Nothing Like a Pepper",
+  "description": "A high-converting, premium brand experience for Dr Pepper, featuring 23 flavors and a bold, mysterious aesthetic.",
+  "requestFramePermissions": ["geolocation"]
+}
